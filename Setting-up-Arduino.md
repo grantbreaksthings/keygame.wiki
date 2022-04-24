@@ -15,5 +15,10 @@ https://docs.arduino.cc/software/ide-v1/tutorials/Windows
 The keygame uses a small module called the Seeed XIAO RP2040, created by Seeed Studios. This module is essentially the brain of the keygame. It contains the main microcontroller (RP2040) that powers the whole system. 
 This module is supported in Arduino, instructions for Arduino installation can be found here:
 
-https://wiki.seeedstudio.com/XIAO-RP2040-with-Arduino/
+https://wiki.seeedstudio.com/XIAO-RP2040-with-Arduino/#software-setup
+
+I am not a big fan of their installation instructions, so I will try to explain it more clearly here:
+
+1. Open the Arduino IDE
+
 
