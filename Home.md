@@ -1,5 +1,8 @@
 # Getting Started
-How to install kicad, arduino, various installation for the RP2040 dependencies
+## Setting up Arduino
+## Getting the code
+## Setting up KiCad
+
 # Hardware
 Explanations of the different parts of the system
 # Software
