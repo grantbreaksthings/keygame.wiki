@@ -1,0 +1,6 @@
+Getting the code for the keygame is done using Git. Git is a version control system that is used to collaborate and record the development of your code.
+
+Git can be installed on Linux, Mac, and Windows. Git provides good documentation for downloading and installing Git, either on the commandline or using a GUI.
+
+[Downloading and Installing Git](https://git-scm.com/downloads)
+
