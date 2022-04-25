@@ -11,8 +11,17 @@
 ### Speaker
 ### Expansion Headers
 ## Schematics
+## Board Files
+## Ordering Boards
+
 # Software
-Software documentation for buttons
-Links to documentation for u8g2
-Porting Arduboy Games
-# Additional Docs
+## KeygameInputs
+## U8G2
+## Seeed Xiao RP2040 Library
+
+# Contributing
+
+# Misc
+## Porting Arduboy Games
+## Advanced Work
+## Additional Docs
