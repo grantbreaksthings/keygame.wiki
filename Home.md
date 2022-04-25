@@ -4,7 +4,13 @@
 ## Setting up KiCad
 
 # Hardware
-Explanations of the different parts of the system
+## How it works
+### Button Shift Register
+### Paddle
+### Screen
+### Speaker
+### Expansion Headers
+## Schematics
 # Software
 Software documentation for buttons
 Links to documentation for u8g2
