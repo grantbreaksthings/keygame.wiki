@@ -4,3 +4,5 @@ Git can be installed on Linux, Mac, and Windows. Git provides good documentation
 
 [Downloading and Installing Git](https://git-scm.com/downloads)
 
+Further learning with Git
+https://missing.csail.mit.edu/2020/version-control/
