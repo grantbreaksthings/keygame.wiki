@@ -22,33 +22,42 @@ I am not a big fan of their installation instructions, so I will try to explain 
 1. Open the Arduino IDE
 
 ![](https://github.com/grantbreaksthings/keygame/blob/825fd895753f6c506c9fcf66c9fe2c0088ef2f5d/docs/rp2040_install/step1.png)
+
 2. Go to File > Preferences
 
 ![](https://github.com/grantbreaksthings/keygame/blob/825fd895753f6c506c9fcf66c9fe2c0088ef2f5d/docs/rp2040_install/step2.png)
+
 3. Click the button next to Additional Board Manager URLs
 
 ![](https://github.com/grantbreaksthings/keygame/blob/825fd895753f6c506c9fcf66c9fe2c0088ef2f5d/docs/rp2040_install/step3.png)
+
 4. Your window for board URLs might be blank, that is OK. I have added some other boards URLs already that you can see here
 
 ![](https://github.com/grantbreaksthings/keygame/blob/825fd895753f6c506c9fcf66c9fe2c0088ef2f5d/docs/rp2040_install/step4.png)
+
 5. Copy paste this text onto an empty line and click OK
 ```
 https://files.seeedstudio.com/arduino/package_seeeduino_boards_index.json
 ```
 
 ![](https://github.com/grantbreaksthings/keygame/blob/825fd895753f6c506c9fcf66c9fe2c0088ef2f5d/docs/rp2040_install/step5.png)
+
 6. Close out of those windows and go to Tools > Board > Board Manager
 
 ![](https://github.com/grantbreaksthings/keygame/blob/825fd895753f6c506c9fcf66c9fe2c0088ef2f5d/docs/rp2040_install/step6.png)
+
 7. In this window, search for the `seeed xiao RP2040`
 
 ![](https://github.com/grantbreaksthings/keygame/blob/825fd895753f6c506c9fcf66c9fe2c0088ef2f5d/docs/rp2040_install/step7.png)
+
 8. Click the Install button. 
 
 ![](https://github.com/grantbreaksthings/keygame/blob/825fd895753f6c506c9fcf66c9fe2c0088ef2f5d/docs/rp2040_install/step8.png)
+
 9. Close out of that window and see if the `Seeed XIAO RP2040` board is available in your boards menu. If it is, select it
 
 ![](https://github.com/grantbreaksthings/keygame/blob/825fd895753f6c506c9fcf66c9fe2c0088ef2f5d/docs/rp2040_install/step9.png)
+
 
 ### `u8g2` OLED Screen Library
 The screen on the keygame is an SH1106 based SPI driven OLED display. This display can be driven by the `u8g2` library. The documentation and source code for this library can be found here
