@@ -5,11 +5,11 @@
 
 # Hardware
 * How it works
-** Button Shift Register
-** Paddle
-** Screen
-** Speaker
-** Expansion Headers
+    * Button Shift Register
+    * Paddle
+    * Screen
+    * Speaker
+    * Expansion Headers
 * Schematics
 * Board Files
 * Ordering Boards
