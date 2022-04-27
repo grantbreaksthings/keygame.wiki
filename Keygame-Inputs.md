@@ -41,13 +41,13 @@ Read the current position of the paddle. All the way to one side is 0, all the w
 *Parameters:* A button mask
 *Returns:* Boolean. True if the button in that mask was pressed, False otherwise.
 
-Check to see if a button has been pressed. This uses the button `#define`s.
+Check to see if a given button has been pressed
 
 ## `rawRead()`
 *Parameters:* None
 *Returns:* The raw value from the button shift register. 
 
-Each button sets a different bit in this value. See `#define`s for more info.
+Each button sets a different bit in this value
 
 # KeygameInputs Constructors
 
@@ -110,4 +110,60 @@ void loop() {
 }
 ```
 
+# Using `rawRead`, `pressed(const int button)`, and the `#define`s
+This is a bit more advanced, so I have put it at the bottom. If you are using a speed critical application, these functions might be of use to you. `upPressed`, `downPressed`, etc all do a full read of the button shift register. This is slow (especially because it's bitbanged), as you need to do a full read for each button you check. Technically you don't need to do this, the state of all the buttons is in the shift register and you only need to do it once!
 
+## Using `rawRead` and `#define`s
+```C++
+#include <Arduino.h>
+// Include the KeygameInputs library
+#include <KeygameInputs.h>
+
+// Define a KeygameInputs object using the default constructor
+KeygameInputs inputs;
+
+void setup() {
+  // open the serial port at 9600 bps:
+  Serial.begin(9600); 
+}
+
+void loop(){
+  // Read the shift register, only one time
+  int value = inputs.rawRead();
+  // Check if the up button was pressed
+  if(value & KEYGAME_BTN_UP){
+    Serial.println("Pressed up!");
+  }
+  // Check if the down button or left button was pressed
+  if(value & (KEYGAME_BTN_DOWN | KEYGAME_BTN_LEFT){
+    Serial.println("Pressed down or left");
+  }
+}
+```
+## Using `checkPressed` and `#define`s
+```C++
+#include <Arduino.h>
+// Include the KeygameInputs library
+#include <KeygameInputs.h>
+
+// Define a KeygameInputs object using the default constructor
+KeygameInputs inputs;
+
+void setup() {
+  // open the serial port at 9600 bps:
+  Serial.begin(9600); 
+}
+
+void loop(){
+  // Read the shift register, only one time
+  // Check if the up button was pressed
+  if(inputs.checkPressed(KEYGAME_BTN_UP)){
+    Serial.println("Pressed up!");
+  }
+  // Check if the down button or left button was pressed
+  // This does another read of the button shift register
+  if(inputs.checkPressed(KEYGAME_BTN_DOWN | KEYGAME_BTN_LEFT)){
+    Serial.println("Pressed down or left");
+  }
+}
+```
