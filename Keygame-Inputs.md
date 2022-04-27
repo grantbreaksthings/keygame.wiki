@@ -176,5 +176,4 @@ void loop(){
 #define KEYGAME_BTN_RIGHT 0b1000
 #define KEYGAME_BTN_A     0b10000
 #define KEYGAME_BTN_B     0b100000
-
 ```
