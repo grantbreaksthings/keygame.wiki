@@ -1,3 +1,5 @@
+The buttons can be read with the `KeygameInputs` library
+
 # `KeygameInputs` Functions
 
 ## `readPaddle()`
