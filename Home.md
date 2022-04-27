@@ -15,9 +15,9 @@
 * Ordering Boards
 
 # Software
-* KeygameInputs
-* U8G2
-* Seeed Xiao RP2040 Library
+* Controlling the buttons and paddle
+* Controlling the screen
+* Controlling the speaker
 
 # Contributing
 
