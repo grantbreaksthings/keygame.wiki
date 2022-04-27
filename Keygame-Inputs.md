@@ -135,7 +135,7 @@ void loop(){
     Serial.println("Pressed up!");
   }
   // Check if the down button or left button was pressed
-  if(value & (KEYGAME_BTN_DOWN | KEYGAME_BTN_LEFT){
+  if(value & (KEYGAME_BTN_DOWN | KEYGAME_BTN_LEFT)){
     Serial.println("Pressed down or left");
   }
 }
@@ -166,4 +166,15 @@ void loop(){
     Serial.println("Pressed down or left");
   }
 }
+```
+
+## All the `#define`s
+```C++
+#define KEYGAME_BTN_UP    0b1
+#define KEYGAME_BTN_DOWN  0b10
+#define KEYGAME_BTN_LEFT  0b100
+#define KEYGAME_BTN_RIGHT 0b1000
+#define KEYGAME_BTN_A     0b10000
+#define KEYGAME_BTN_B     0b100000
+
 ```
