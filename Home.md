@@ -15,9 +15,9 @@
 * Ordering Boards
 
 # Software
-* Controlling the buttons and paddle
-* Controlling the screen
-* Controlling the speaker
+* [Controlling the buttons and paddle](https://github.com/grantbreaksthings/keygame/wiki/Controlling-the-buttons-and-paddle#keygameinputs-example-code)
+* [Controlling the screen](https://github.com/grantbreaksthings/keygame/wiki/Controlling-the-screen)
+* [Controlling the speaker](https://github.com/grantbreaksthings/keygame/wiki/Controlling-the-speaker)
 
 # Contributing
 
