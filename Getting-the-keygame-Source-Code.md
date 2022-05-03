@@ -4,5 +4,12 @@ Git can be installed on Linux, Mac, and Windows. Git provides good documentation
 
 [Downloading and Installing Git](https://git-scm.com/downloads)
 
+Once you have the git commandline downloaded, getting the source code is as easy as
+
+```
+git clone https://github.com/grantbreaksthings/keygame.git
+```
+
 Further learning with Git
+
 https://missing.csail.mit.edu/2020/version-control/
