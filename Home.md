@@ -1,8 +1,10 @@
 Split this in half. Hardware and Software.
 
-# Getting Started
+# Getting Started (software)
 * [Setting up Arduino](https://github.com/grantbreaksthings/keygame/wiki/Setting-up-Arduino)
 * Getting the keygame libraries
+
+# Getting Started (hardware)
 * Setting up KiCad
 
 # Hardware
