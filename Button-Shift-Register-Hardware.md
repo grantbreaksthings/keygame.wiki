@@ -12,19 +12,19 @@ Lets break it down into two different definitions:
 Our shift register just holds (registers) 8 bits of data. It gets each bit by reading a pin, and we hooked our pins up to buttons. Therefore, a each bit in the register is one button. If the button is pressed, that bit goes high in the shift register. If the button is not pressed, that bit goes low. 
  
 2. Shift. In computer hardware, shifting is moving bits to the left or the right
-Shifting bits looks like this
+Shifting bits looks like this:
 
+Take 00110100 and shift it to the right.
 
-In the keygame, this is 
 ```
 00011010 // shift one bit to the right
 00001101 // shift two bits to the right
 00000110 // shift three bits to the right
 ```
 
-In a shift register, you can actually take a bit and shift it completely *out* of the register and onto a data pin. That would look like this:
+In a shift register, you can actually take a bit and shift it completely *out* of the register and onto a data pin. For example:
 
-Take the binary number `00101010` and shift it to the rightTake the binary number `00110100` and shift it to the right. . As each bit leaves the right hand side of the register, pop it out onto the data pin
+Take the binary number `00110100` and shift it to the right. As each bit leaves the right hand side of the register, pop it out onto the data pin
 
 ```
 -------- D
@@ -68,7 +68,7 @@ XXBARLDU
 Now that those bits are in the register, we can shift them out and read them all on one pin!
 
 
-A, B, and Down Pressed
+A, B, and Down Pressed. Shift six times to get all the data out of the register.
 ```
 XXBARLDU Data Pin
 00110010 X        // Unshifted
@@ -80,3 +80,5 @@ XXBARLDU Data Pin
 00000001 1        // Shift out a pressed A button
 00000000 1        // Shift out a pressed B button
 ```
+
+That's the basics of how a shift register works!
