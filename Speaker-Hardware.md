@@ -1,0 +1,1 @@
+The speaker is very simple! It's just a normal 8 ohm speaker, being driven directly from Pin 0 of the XIAO RP2040. Nothing special here.
