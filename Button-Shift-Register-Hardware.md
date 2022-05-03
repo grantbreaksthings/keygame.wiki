@@ -82,3 +82,53 @@ XXBARLDU Data Pin
 ```
 
 That's the basics of how a shift register works!
+
+# Going Practical: The 74HC165 Shift Register
+
+The shift register I chose is the 74HC165. If you work in computer hardware, you'll become very familiar with the 7400 series of logic components.
+
+Lots of companies make the 74HC165, kind of like how lots of companies can make a gasket for your Toyota. I like the documentation from Texas Instruments, so I will use their datasheet here.
+
+LINK TO TI DATASHEET
+
+IMAGE OF 74HC165
+
+On the schematic, the 74HC165 is hooked up like this
+
+IMAGE OF SCHEMATIC
+
+Buttons hooked up to the inputs, and it's being controlled by three pins from the XIAO RP2040. These three pins are clock, data, and latch.
+
+### Data Pin
+The data pin is the pin that the data gets shifted onto. It's pin number 9 on the shift register. This pin is also called QH on the Texas Instruments Datasheet and Q7 on the schematic. Why three names? Seriously, there is no reason. Everyone likes to use their own because engineers are persnickety. I will keep calling it the data pin, since it makes the most immediate sense.
+
+Each time we do a shift, a new value gets put on this pin, high or low. We can then read the state of the pin to know if that button was pressed
+
+### Latch Pin
+The latch pin is used to tell the shift register that we are ready to start shifting. It "latches" the data into the shift register and prevents new button values from being read. This is pin 1 on the shift register. It is also called SH/LD (shift/load) on the Texas Instruments Datasheet and PL on the schematic.
+
+When this is low, button values are read into the shift register. When this goes high, the data gets latched into the shift register and new button values cannot be read. If you toggle the clock pin, data will be shifted out of the register and onto the data pin
+
+### Clock Pin
+The clock pin is used to tell the shift register that we want to shift a single bit out of the register. Each time the clock goes high, the value in the shift register is shifted to the right and one bit comes out onto the data pin. The clock pin is pin 2 on the shift register. It is also called CLK on the Texas Instruments Datasheet and CP on the schematic.
+
+When the latch pin is low, the clock pin does nothing.
+
+# Going Technical: Reading data out of the 74HC165
+
+This is how the driver I wrote actually interfaces with the 74HC165:
+
+1. Set the latch pin from low to high. This latches data and tells the shift register that we want to start to shift.
+2. Set the clock low, then high. In other words, toggle it.
+3. Read the state of the data pin, save it for later.
+4. Repeat steps 2 and 3 eight times to shift out the whole register.
+5. Return all the bits we've shifted out as a single byte.
+
+You can see the code for it here!
+
+# Additional Resources
+
+The shift register we are using is a Parallel In/ Serial Out (PISO) shift register, lots of other resources use that term.
+
+https://learn.sparkfun.com/tutorials/shift-registers/all
+https://www.instructables.com/Shift-Registers-How-Do-They-Work/
