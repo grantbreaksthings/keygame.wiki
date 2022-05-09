@@ -2,20 +2,20 @@ Split this in half. Hardware and Software.
 
 # Getting Started (software)
 * [Setting up Arduino](https://github.com/grantbreaksthings/keygame/wiki/Setting-up-Arduino)
-* Getting the keygame libraries
+* [Getting the keygame libraries](https://github.com/grantbreaksthings/keygame/wiki/Setting-up-Arduino)
 
 # Getting Started (hardware)
 * Setting up KiCad
+* Setting up EasyEDA
 
 # Hardware
 * How it works
-    * Button Shift Register
-    * Paddle
-    * Screen
-    * Speaker
-    * Expansion Headers
-* Schematics
-* Board Files
+    * [Button Shift Register](https://github.com/grantbreaksthings/keygame/wiki/Button-Shift-Register-Hardware)
+    * [Paddle](https://github.com/grantbreaksthings/keygame/wiki/Paddle-Hardware)
+    * [Screen](https://github.com/grantbreaksthings/keygame/wiki/Screen-Hardware)
+    * [Speaker](https://github.com/grantbreaksthings/keygame/wiki/Speaker-Hardware)
+    * [Expansion Headers](https://github.com/grantbreaksthings/keygame/wiki/Expansion-Header-Hardware)
+* [Schematics](https://github.com/grantbreaksthings/keygame/wiki/Schematics)
 * Ordering Boards
 
 # Software
@@ -24,8 +24,8 @@ Split this in half. Hardware and Software.
 * [Controlling the speaker](https://github.com/grantbreaksthings/keygame/wiki/Controlling-the-speaker)
 
 # Contributing
+* Submitting fixes and issues
 
 # Misc
-* Porting Arduboy Games
-* Advanced Work
-* Additional Docs
+* [Porting Arduboy Games](https://github.com/grantbreaksthings/keygame/wiki/Porting-Arduboy-Games)
+* [Additional Docs](https://github.com/grantbreaksthings/keygame/wiki/Additional-Documents)
