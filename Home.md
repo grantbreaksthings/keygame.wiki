@@ -5,8 +5,7 @@ Split this in half. Hardware and Software.
 * [Getting the keygame libraries](https://github.com/grantbreaksthings/keygame/wiki/Setting-up-Arduino)
 
 # Getting Started (hardware)
-* Setting up KiCad
-* Setting up EasyEDA
+* [Getting KiCad](https://github.com/grantbreaksthings/keygame/wiki/Getting-KiCad)
 
 # Hardware
 * How it works
@@ -16,7 +15,6 @@ Split this in half. Hardware and Software.
     * [Speaker](https://github.com/grantbreaksthings/keygame/wiki/Speaker-Hardware)
     * [Expansion Headers](https://github.com/grantbreaksthings/keygame/wiki/Expansion-Header-Hardware)
 * [Schematics](https://github.com/grantbreaksthings/keygame/wiki/Schematics)
-* Ordering Boards
 
 # Software
 * [Controlling the buttons and paddle](https://github.com/grantbreaksthings/keygame/wiki/Controlling-the-buttons-and-paddle#keygameinputs-example-code)
