@@ -24,7 +24,7 @@ Split this in half. Hardware and Software.
 * [Controlling the speaker](https://github.com/grantbreaksthings/keygame/wiki/Controlling-the-speaker)
 
 # Contributing
-* Submitting fixes and issues
+* [Contributing through GitHub](https://github.com/grantbreaksthings/keygame/wiki/Submitting-Issues-and-Fixes)
 
 # Misc
 * [Porting Arduboy Games](https://github.com/grantbreaksthings/keygame/wiki/Porting-Arduboy-Games)
