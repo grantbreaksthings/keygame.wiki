@@ -5,8 +5,11 @@ KiCad is available for all major operating systems. [All downloads are here](htt
 
 ## KiCad for Asst. Linux Distros
 [Ubuntu](https://www.kicad.org/download/ubuntu/)
+
 [Debian](https://www.kicad.org/download/debian/)
+
 [Arch](https://www.kicad.org/download/arch-linux/)
+
 Package Manager
 ```
 sudo apt install kicad
