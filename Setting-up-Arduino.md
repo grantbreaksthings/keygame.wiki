@@ -87,5 +87,11 @@ Installing this library is pretty simple
 ![](https://github.com/grantbreaksthings/keygame/blob/c2f5a7aa9a29fed787cf472cce414ec78f848bd2/docs/u8g2%20install/step5.png)
 
 ### keygame Libraries
-These are libraries that were written expressely for the keygame. I wrote them and intend to support them. They can be installed like this.
-TODO
+These are libraries that were written expressely for the keygame. I wrote them and intend to support them.
+
+1. Clone this repo to your local machine
+2. Inside of the repo, navigate to `keygame/arduino-software` and find the file called `KeygameInputs.zip`
+3. Open up your Arduino IDE and click Sketch > Include Library > Add .Zip Library...
+![Sketch > Include Library > Add .Zip Library...](https://github.com/grantbreaksthings/keygame/blob/main/docs/wiki/keygame_install/include-lib-1.png)
+4. Find where the `KeygameInputs.zip` file is on your machine and select it. Arduino will handle the install from there
+![Find, Click OK to install](https://github.com/grantbreaksthings/keygame/blob/main/docs/wiki/keygame_install/2.png)
